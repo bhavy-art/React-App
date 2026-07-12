@@ -1,0 +1,11 @@
+.Product{
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-top: 10px;
+    width: 50%;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
